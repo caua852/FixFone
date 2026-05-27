@@ -1,0 +1,117 @@
+body{
+    background-color: #101123;
+}
+
+.navbar{
+   height: 100px;
+   font-size: 25px;
+   align-items: center;
+   background-color: #1d1f41;
+   color: azure;
+}
+
+.hero{
+    height: 100vh;
+    background-image:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url("img/Design sem nome.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.container_hero{
+    height: 100vh;
+    font-size: 30px;
+}
+
+.subtitulo{
+    color: #ffb703;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.hero h1{
+    font-size: 70px;
+    font-weight: bold;
+
+    margin-top: 20px;
+}
+
+.hero p{
+    font-size: 22px;
+    max-width: 850px;
+    margin: 25px auto;
+}
+
+.botao{
+    width: 250px;
+    height: 55px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    background-color: #ffb703;
+    color: black;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.botao:hover{
+    transform: scale(1.05);
+    background-color: #e09b00;
+}
+
+.card-fix{
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    background-color: #1d1f41;
+    color: azure;
+}
+h2{
+    color: #e09b00;
+
+}
+
+h1{
+    color: #e09b00;
+
+}
+
+.orcamento{
+    background-color: #0d1b2a;
+    padding: 100px 0;
+}
+
+.titulo-orcamento{
+    color:  #e09b00;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.card-orcamento{
+    background-color: #1d1f41;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+.form-control,
+.form-select{
+    height: 55px;
+    border-radius: 10px;
+}
+
+
+#valor{
+    color: #ffb703;
+    font-size: 32px;
+    font-weight: bold;
+}

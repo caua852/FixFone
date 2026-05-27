@@ -1,0 +1,196 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+  </head>
+
+  <body>
+    <section>
+      <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+            <img
+              src="img/73e7e156-a01b-4663-ae35-88a0220156bd.png"
+              alt="Logo FixFone"
+              width="190"
+              class="logo"
+            />
+            <h1 class=" " style="color: darkorange">
+              Fix <span style="color: rgb(202, 197, 197)">Fone</span>
+            </h1>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#" >Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#servicos">Serviços</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <section class="hero">
+      <div class="container">
+        <div class="d-flex justify-content-center">
+          <div class="col-lg-9" id="texto">
+            <span>Conserto rápido e atendimento de confiaça.</span>
+
+            <h1>Seu smartphone em boas mãos</h1>
+            <p>
+              Nossa assistência técnica oferece soluções completas para
+              celulares, desde troca de tela e bateria até reparos avançados,
+              sempre com qualidade, agilidade e garantia.
+            </p>
+            <a href="#Orcamento">
+              <button class="btn mt-4 botao">Fazer Orçamento</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="servicos py-5" id="servicos">
+      <div class="container">
+        <h2 class="text-center mb-5 titulo-servicos">Nossos Serviços</h2>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card card-fix shadow-lg">
+              <img
+                src="img/conserto-de-tela-de-celular-quebrada-tela-de-smartphone_338851-649.avif"
+                class="card-img-top"
+                alt="Troca de Tela"
+              />
+
+              <div class="card-body">
+                <h3 class="card-title">Troca de Tela</h3>
+
+                <p class="card-text">
+                  Conserto rápido e seguro para telas quebradas.
+                </p>
+
+                <button class="btn btn-warning">Saiba Mais</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card card-fix shadow-lg">
+              <img
+                src="img/problemas-com-bateria.jpg"
+                class="card-img-top"
+                alt="Troca de Bateria"
+              />
+
+              <div class="card-body">
+                <h3 class="card-title">Troca de Bateria</h3>
+
+                <p class="card-text p-3">
+                  Mais duração e desempenho para seu smartphone.
+                </p>
+
+                <button class="btn btn-warning">Saiba Mais</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card card-fix shadow-lg">
+              <img
+                src="img/iphone-water-damage-1-1200x800-1.jpg"
+                class="card-img-top"
+                alt="Banho Químico"
+              />
+
+              <div class="card-body">
+                <h3 class="card-title">Banho Químico</h3>
+
+                <p class="card-text">
+                  Recuperar aparelhos que foram danificados por água.
+                </p>
+
+                <button class="btn btn-warning">Saiba Mais</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="orcamento py-5" id="Orcamento">
+      <div class="container">
+        <h2 class="text-center mb-5 titulo-orcamento">
+          Simulador de Orçamento
+        </h2>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <div class="card-orcamento">
+              <input
+                type="text"
+                id="nome"
+                class="form-control mb-3"
+                placeholder="Digite seu nome"
+              />
+
+              <input
+                type="email"
+                id="email"
+                class="form-control mb-3"
+                placeholder="Digite seu e-mail"
+              />
+
+              <select id="servico" class="form-select mb-4">
+                <option value="0">Selecione o serviço...</option>
+                <option value="300">Troca de Tela</option>
+                <option value="150">Troca de Bateria</option>
+                <option value="100">Limpeza/Banho Químico</option>
+              </select>
+
+              <h3 id="valor" class="text-center">Valor Estimado: R$ 0,00</h3>
+
+              <button
+                class="btn btn-warning w-100 mt-4"
+                onclick="enviarPedido()"
+              >
+                Enviar Pedido
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="index.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
